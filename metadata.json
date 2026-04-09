@@ -1,0 +1,5 @@
+{
+  "name": "QuantAI: Investment Recommendation System",
+  "description": "An AI-powered quantitative finance platform providing personalized investment advice, portfolio optimization, and market analysis.",
+  "requestFramePermissions": []
+}
